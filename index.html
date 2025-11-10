@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nãomexa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    
+    <header>
+        <div class="header-container">
+            <div class="logo">SePerdeu?<span>Aqui</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#products">Produtos</a></li>
+                    <li><a href="novidades.html">Novidades</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#fidelidade">Fidelidade</a></li>
+                    <li class="cart-icon" id="cart-icon">
+                        Carrinho
+                        <span class="cart-count" id="cart-count">0</span>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner principal -->
+    <section class="hero">
+        <h1>Estilo pra quem não tem oq fazer.</h1>
+        <p>Descubra produtos cuidadosamente selecionados com design limpo e funcional</p>
+        <a href="#products" class="btn">Ver Produtos</a>
+    </section>
+
+    <!-- Seção de produtos -->
+    <section class="products" id="products">
+        <h2 class="section-title">Nossos Produtos</h2>
+        <div class="products-grid" id="products-grid">
+            <!-- Os produtos serão inseridos via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Carrinho lateral -->
+    <div class="overlay" id="overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Itens do carrinho serão inseridos aqui -->
+        </div>
+        <div class="cart-total">
+            Total: R$ <span id="cart-total">0.00</span>
+        </div>
+        <button class="checkout-btn">Finalizar Compra</button>
+    </div>
+    <section id="sobre" class="products">
+        <h2 class="section-title">Sobre nós</h2>
+        <p>Nossa loja nasceu do desejo de oferecer soluções práticas e de qualidade que realmente façam diferença no dia a dia das pessoas. Desde o início, acreditamos que confiança e inovação são a base de um bom relacionamento com o cliente. Nossa missão é entregar uma experiência simples, eficiente e acolhedora, sempre com foco na satisfação de quem nos escolhe. Guiados por valores como transparência, respeito e compromisso, buscamos aprimorar constantemente nossos produtos e serviços. O que nos diferencia é o cuidado com cada detalhe e a vontade de superar expectativas. Nosso propósito é crescer junto com nossos clientes, transformando necessidades em resultados reais e duradouros.</p>
+    </section>
+    <section id="contato" class="products">
+        <h2 class="section-title">Contato</h2>
+        <table border="1">
+            <tr>
+                <th>EL</th>
+                <th>Cidade</th>
+                <th>Endereço</th>
+                <th>Contato</th>
+            </tr>
+            <tr>
+                <td>GG</td>
+                <td>Volta pra mim</td>
+                <td>Av. não esqueco ela - 123 - Centro</td>
+                <td>(47) 3521-1234</td>
+            </tr>
+            <tr>
+                <td>BB</td>
+                <td>não esqueço</td>
+                <td>Av. volta pra mim por favor</td>
+                <td>(47) 2505-2009</td>
+            </tr>
+            <tr>
+                <td>JG</td>
+                <td>quero ela de volta</td>
+                <td>Av. não esqueço ficante</td>
+                <td>(68) 2505-1904</td>
+            </tr>
+        </table>
+    </section>
+    <section id="fidelidade" class="products">
+        <h2 class="section-title">Fidelidade</h2>
+        <p>Pensando em valorizar quem faz parte da nossa história, criamos o Programa de Fidelidade, um jeito simples e vantajoso de transformar cada compra em benefícios exclusivos. A cada compra realizada, você acumula pontos que podem ser trocados por descontos, produtos especiais ou frete grátis. Clientes fidelizados também têm acesso antecipado a lançamentos, promoções exclusivas e ofertas personalizadas de acordo com o seu perfil de compras. Quanto mais você participa, mais vantagens ganha! Clientes frequentes ainda recebem presentes em datas comemorativas e benefícios extras em eventos da loja. Cadastre-se gratuitamente e comece a aproveitar, sua fidelidade é sempre recompensada.</p>
+    </section>
+    <!-- Rodapé -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 SePerdeu?Aqui. Todos os direitos reservados.</p>
+            <div class="footer-links">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Serviço</a>
+                <a href="#">Contato</a>
+            </div>
+        </div>
+    </footer>
+<script src="script.js"></script> 
+
+</body>
+</html>
